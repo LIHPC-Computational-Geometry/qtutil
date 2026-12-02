@@ -4,6 +4,7 @@
       {
         "name": "ci",
         "cacheVariables": {
+          "Qt5_ROOT": "/usr/lib/x86_64-linux-gnu/cmake",
           "GUIToolkitsVariables_ROOT": "$env{INSTALL_DIR}/guitoolkitsvariables",
           "TkUtil_ROOT": "$env{INSTALL_DIR}/tkutil"
         }
